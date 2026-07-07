@@ -6,7 +6,7 @@ using namespace std;
 class FileExplorer
 {
 private:
-    filesystem::path E_CurrentFile;
+    filesystem::path E_RutaActual;
 
 public:
     FileExplorer(/* args */);

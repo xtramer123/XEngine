@@ -3,31 +3,31 @@
 using namespace ImGui;
 FileExplorer::FileExplorer()
 {
-    E_CurrentFile = filesystem::current_path() / "assets";
-    if (!filesystem::exists(E_CurrentFile))
+    E_RutaActual = filesystem::current_path() / "assets";
+    if (!filesystem::exists(E_RutaActual))
     {
-        filesystem::create_directories(E_CurrentFile);
+        filesystem::create_directories(E_RutaActual);
     }
 }
 
 void FileExplorer::Draw()
 {
     Begin("Explorador de Recursos");
-    if (E_CurrentFile.filename() != "assets")
+    if (E_RutaActual.filename() != "assets")
     {
         if (Button("<- Volver"))
         {
-            E_CurrentFile = E_CurrentFile.parent_path();
+            E_RutaActual = E_RutaActual.parent_path();
         }
         SameLine();
     }
 
     // Mostrar ruta actual de forma visual
-    Text("Directorio Actual: %s", E_CurrentFile.filename().string().c_str());
+    Text("Directorio Actual: %s", E_RutaActual.filename().string().c_str());
     Separator();
 
     // recorrer disco duro
-    for (const auto &entry : filesystem::directory_iterator(E_CurrentFile))
+    for (const auto &entry : filesystem::directory_iterator(E_RutaActual))
     {
         const auto &path = entry.path();
         string fileNameStr = path.filename().string();
@@ -36,7 +36,7 @@ void FileExplorer::Draw()
         {
             if (Button(("[Carpeta]" + fileNameStr).c_str()))
             {
-                E_CurrentFile /= path.filename();
+                E_RutaActual /= path.filename();
             }
         }
         else
