@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/0f405464b18a29c336feee8a19316663/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/4976864d3f4266b532ccde6af6f8e077/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

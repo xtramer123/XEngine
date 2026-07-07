@@ -1,0 +1,10 @@
+^C:\USERS\ISAAC\DOCUMENTS\C-C++\XENGINE\BUILD\_DEPS\SFML-SUBBUILD\CMAKEFILES\82767BFEB906B5B50963170FB5596828\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Insiders\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild -BC:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/sfml-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

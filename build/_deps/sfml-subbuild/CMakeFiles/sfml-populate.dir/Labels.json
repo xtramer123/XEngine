@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/82767bfeb906b5b50963170fb5596828/sfml-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/eb7767d138ff87f8b01165508fa95a62/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/sfml-subbuild/CMakeFiles/7956e9114f0de1303e43ec076b85356a/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}

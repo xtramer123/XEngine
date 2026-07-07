@@ -1,0 +1,14 @@
+# Target labels
+ imgui-sfml-populate
+# Source files and their labels
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/imgui-sfml-populate
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/af18207c6d3e1aa230a17ee91de46714/imgui-sfml-populate.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/d1470b855f88543c0c01b63dbaa253fb/imgui-sfml-populate-complete.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-build.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-configure.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-download.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-install.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-mkdir.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-patch.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-test.rule
+C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/CMakeFiles/9c292221854bc1213eaf187654388310/imgui-sfml-populate-update.rule
