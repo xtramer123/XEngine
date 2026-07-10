@@ -17,6 +17,7 @@ void FileExplorer::Draw()
     {
         if (Button("<- Volver"))
         {
+            // aqui regresamos a la ruta si estamos en una subcarpeta
             E_RutaActual = E_RutaActual.parent_path();
         }
         SameLine();
@@ -34,7 +35,7 @@ void FileExplorer::Draw()
 
         if (entry.is_directory())
         {
-            if (Button(("[Carpeta]" + fileNameStr).c_str()))
+            if (Button(("[Carpeta] -> " + fileNameStr).c_str()))
             {
                 E_RutaActual /= path.filename();
             }

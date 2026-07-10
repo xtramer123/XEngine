@@ -6,6 +6,7 @@
 			"paths" : 
 			[
 				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/FileExplorer.cpp",
+				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/InspectorPanel.cpp",
 				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Motor/Engine.cpp",
 				"C:/Users/Isaac/Documents/c-c++/XEngine/src/main.cpp"
 			],
@@ -21,6 +22,7 @@
 			"paths" : 
 			[
 				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/FileExplorer.hpp",
+				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/InspectorPanel.hpp",
 				"C:/Users/Isaac/Documents/c-c++/XEngine/src/Motor/Engine.hpp"
 			],
 			"recurse" : true

@@ -374,6 +374,8 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   <ItemGroup>
     <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\FileExplorer.cpp" />
     <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\FileExplorer.hpp" />
+    <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\InspectorPanel.cpp" />
+    <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\InspectorPanel.hpp" />
     <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Motor\Engine.cpp" />
     <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Motor\Engine.hpp" />
     <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\main.cpp" />

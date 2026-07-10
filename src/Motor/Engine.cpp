@@ -1,9 +1,9 @@
 #include "Motor/Engine.hpp"
 #include "imgui-SFML.h"
 
-Engine::Engine() : isRunning(true)
+Engine::Engine() : isRunning(true), E_backgroundColor(33, 33, 33)
 {
-    E_Window.create(VideoMode(800, 600), "XEngine 0.0.1");
+    E_Window.create(VideoMode(1280, 720), "XEngine 0.0.1");
     E_Window.setVerticalSyncEnabled(true);
 
     if (!ImGui::SFML::Init(E_Window))
@@ -49,8 +49,9 @@ void Engine::Update(float dt)
 
 void Engine::render()
 {
-    E_Window.clear(Color(33, 33, 33));
+    E_Window.clear(E_backgroundColor);
     E_explorador.Draw();
+    E_inspector.draw(E_Window, E_backgroundColor);
     ImGui::SFML::Render(E_Window);
     E_Window.display();
 }

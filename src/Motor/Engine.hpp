@@ -1,6 +1,7 @@
 #pragma once
 #include <SFML/Graphics.hpp>
 #include "Editor/FileExplorer.hpp"
+#include "Editor/InspectorPanel.hpp"
 using namespace sf;
 
 class Engine
@@ -12,6 +13,9 @@ private:
     //__Nuevos_Subsistemas___
     FileExplorer E_explorador;
     Clock m_ImguiClock;
+    InspectorPanel E_inspector;
+    // propiedades globales
+    Color E_backgroundColor;
 
 public:
     Engine();

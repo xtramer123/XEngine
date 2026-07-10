@@ -4,6 +4,9 @@
     <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\FileExplorer.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\InspectorPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Motor\Engine.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -13,6 +16,9 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\FileExplorer.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Editor\InspectorPanel.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="C:\Users\Isaac\Documents\c-c++\XEngine\src\Motor\Engine.hpp">

@@ -5,6 +5,7 @@
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "C:/Users/Isaac/Documents/c-c++/XEngine/src/*.cpp")
 set(OLD_GLOB
   "C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/FileExplorer.cpp"
+  "C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/InspectorPanel.cpp"
   "C:/Users/Isaac/Documents/c-c++/XEngine/src/Motor/Engine.cpp"
   "C:/Users/Isaac/Documents/c-c++/XEngine/src/main.cpp"
   )
@@ -58,6 +59,7 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "C:/Users/Isaac/Documents/c-c++/XEngine/src/*.hpp")
 set(OLD_GLOB
   "C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/FileExplorer.hpp"
+  "C:/Users/Isaac/Documents/c-c++/XEngine/src/Editor/InspectorPanel.hpp"
   "C:/Users/Isaac/Documents/c-c++/XEngine/src/Motor/Engine.hpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
