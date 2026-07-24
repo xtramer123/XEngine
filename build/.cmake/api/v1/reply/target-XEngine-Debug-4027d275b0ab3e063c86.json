@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "MinSizeRel/XEngine.exe"
+			"path" : "Debug/XEngine.exe"
 		},
 		{
-			"path" : "MinSizeRel/XEngine.pdb"
+			"path" : "Debug/XEngine.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -90,7 +90,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O1 /Ob1 /DNDEBUG -std:c++17"
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17"
 				}
 			],
 			"defines" : 
@@ -141,11 +141,11 @@
 	[
 		{
 			"backtrace" : 2,
-			"id" : "sfml-window::@5730451e331e3690ae65"
+			"id" : "sfml-system::@8cb1db2982443611e568"
 		},
 		{
 			"backtrace" : 2,
-			"id" : "sfml-system::@8cb1db2982443611e568"
+			"id" : "sfml-window::@5730451e331e3690ae65"
 		},
 		{
 			"backtrace" : 2,
@@ -156,11 +156,11 @@
 			"id" : "sfml-audio::@a153e5727587c53fce98"
 		},
 		{
-			"backtrace" : 2,
-			"id" : "ImGui-SFML::@0d4f94df99120bc7405e"
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+			"backtrace" : 2,
+			"id" : "ImGui-SFML::@0d4f94df99120bc7405e"
 		}
 	],
 	"id" : "XEngine::@6890427a1f51a3e7e1df",
@@ -169,11 +169,11 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O1 /Ob1 /DNDEBUG",
+				"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1",
 				"role" : "flags"
 			},
 			{
-				"fragment" : "/machine:x64 /INCREMENTAL:NO",
+				"fragment" : "/machine:x64 /debug /INCREMENTAL",
 				"role" : "flags"
 			},
 			{
@@ -186,27 +186,27 @@
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "_deps\\sfml-build\\lib\\MinSizeRel\\sfml-audio.lib",
+				"fragment" : "_deps\\sfml-build\\lib\\Debug\\sfml-audio-d.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "_deps\\imgui-sfml-build\\MinSizeRel\\ImGui-SFML.lib",
+				"fragment" : "_deps\\imgui-sfml-build\\Debug\\ImGui-SFML_d.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "_deps\\sfml-build\\lib\\MinSizeRel\\sfml-graphics.lib",
+				"fragment" : "_deps\\sfml-build\\lib\\Debug\\sfml-graphics-d.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "_deps\\sfml-build\\lib\\MinSizeRel\\sfml-window.lib",
+				"fragment" : "_deps\\sfml-build\\lib\\Debug\\sfml-window-d.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "_deps\\sfml-build\\lib\\MinSizeRel\\sfml-system.lib",
+				"fragment" : "_deps\\sfml-build\\lib\\Debug\\sfml-system-d.lib",
 				"role" : "libraries"
 			},
 			{
