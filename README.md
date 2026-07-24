@@ -4,6 +4,8 @@
 
 ### *Un motor grafico 2D hecho con fe, sudor y mucho amor por los videojuegos*
 
+*XE = **X**tramer **E**ngine*
+
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue?style=flat&logo=cplusplus&logoColor=white)
 ![SFML](https://img.shields.io/badge/SFML-2.6.1-green?style=flat)
 ![Dear ImGui](https://img.shields.io/badge/Dear%20ImGui-1.89.9-purple?style=flat)
