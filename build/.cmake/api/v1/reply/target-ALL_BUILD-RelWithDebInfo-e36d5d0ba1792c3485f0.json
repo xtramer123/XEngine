@@ -5,7 +5,7 @@
 		"commands" : [],
 		"files" : 
 		[
-			"build/_deps/sfml-src/CMakeLists.txt"
+			"CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -25,13 +25,19 @@
 			"id" : "sfml-system::@8cb1db2982443611e568"
 		},
 		{
+			"id" : "XEngine::@6890427a1f51a3e7e1df"
+		},
+		{
 			"id" : "sfml-main::@81ec5539f1398dd625f6"
+		},
+		{
+			"id" : "sfml-network::@d7f79968b2699e7782cb"
 		},
 		{
 			"id" : "sfml-window::@5730451e331e3690ae65"
 		},
 		{
-			"id" : "sfml-network::@d7f79968b2699e7782cb"
+			"id" : "ImGui-SFML::@0d4f94df99120bc7405e"
 		},
 		{
 			"id" : "sfml-graphics::@98af38147d5fa7e70f61"
@@ -47,7 +53,7 @@
 	{
 		"name" : "CMake"
 	},
-	"id" : "ALL_BUILD::@120c268ab73394db0a9a",
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
 	"isGeneratorProvided" : true,
 	"name" : "ALL_BUILD",
 	"orderDependencies" : 
@@ -56,13 +62,19 @@
 			"id" : "sfml-system::@8cb1db2982443611e568"
 		},
 		{
+			"id" : "XEngine::@6890427a1f51a3e7e1df"
+		},
+		{
 			"id" : "sfml-main::@81ec5539f1398dd625f6"
+		},
+		{
+			"id" : "sfml-network::@d7f79968b2699e7782cb"
 		},
 		{
 			"id" : "sfml-window::@5730451e331e3690ae65"
 		},
 		{
-			"id" : "sfml-network::@d7f79968b2699e7782cb"
+			"id" : "ImGui-SFML::@0d4f94df99120bc7405e"
 		},
 		{
 			"id" : "sfml-graphics::@98af38147d5fa7e70f61"
@@ -73,8 +85,8 @@
 	],
 	"paths" : 
 	{
-		"build" : "_deps/sfml-build",
-		"source" : "build/_deps/sfml-src"
+		"build" : ".",
+		"source" : "."
 	},
 	"sources" : [],
 	"type" : "UTILITY"
