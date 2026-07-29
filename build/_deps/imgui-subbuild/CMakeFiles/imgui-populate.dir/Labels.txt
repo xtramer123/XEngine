@@ -1,14 +1,14 @@
 # Target labels
  imgui-populate
 # Source files and their labels
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/0f405464b18a29c336feee8a19316663/imgui-populate.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/4976864d3f4266b532ccde6af6f8e077/imgui-populate-complete.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-build.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-configure.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-download.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-install.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-mkdir.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-patch.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-test.rule
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/24f8fa4b997f7a036c684d905de9612c/imgui-populate-update.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test.rule
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update.rule

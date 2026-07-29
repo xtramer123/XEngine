@@ -6,22 +6,22 @@ cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 # If CMAKE_DISABLE_SOURCE_CHANGES is set to true and the source directory is an
 # existing directory in our source tree, calling file(MAKE_DIRECTORY) on it
 # would cause a fatal error, even though it would be a no-op.
-if(NOT EXISTS "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-src")
-  file(MAKE_DIRECTORY "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-src")
+if(NOT EXISTS "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-src")
+  file(MAKE_DIRECTORY "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-src")
 endif()
 file(MAKE_DIRECTORY
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-build"
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix"
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/tmp"
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp"
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src"
-  "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-build"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/tmp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp"
 )
 
-set(configSubDirs Debug)
+set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-sfml-subbuild/imgui-sfml-populate-prefix/src/imgui-sfml-populate-stamp${cfgdir}") # cfgdir has leading slash
 endif()

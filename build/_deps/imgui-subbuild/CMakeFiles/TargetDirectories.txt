@@ -1,3 +1,3 @@
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate.dir
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/ALL_BUILD.dir
-C:/Users/Isaac/Documents/c-c++/XEngine/build/_deps/imgui-subbuild/CMakeFiles/ZERO_CHECK.dir
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate.dir
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/edit_cache.dir
+/home/isaac/Documentos/PROYECTOS/XEngine/build/_deps/imgui-subbuild/CMakeFiles/rebuild_cache.dir

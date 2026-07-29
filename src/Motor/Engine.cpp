@@ -3,14 +3,14 @@
 
 Engine::Engine() : isRunning(true), E_backgroundColor(33, 33, 33)
 {
-    E_Window.create(VideoMode(1280, 720), "XEngine 0.0.1");
+    E_Window.create(sf::VideoMode({1280, 720}), "XEngine 0.0.1");
     E_Window.setVerticalSyncEnabled(true);
 
     if (!ImGui::SFML::Init(E_Window))
     {
-        /* code */
     }
 }
+
 Engine::~Engine()
 {
     ImGui::SFML::Shutdown();
@@ -29,16 +29,18 @@ void Engine::run()
 
 void Engine::procesarEvents()
 {
-    Event event;
-    while (E_Window.pollEvent(event))
+    while (const auto event = E_Window.pollEvent())
     {
-        ImGui::SFML::ProcessEvent(E_Window, event);
-        if (event.type == Event::Closed)
+        ImGui::SFML::ProcessEvent(E_Window, *event);
+        if (event->is<sf::Event::Closed>())
         {
             E_Window.close();
         }
-        if (event.type == Event::KeyPressed && event.key.code == Keyboard::Escape)
-            isRunning = false;
+        if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>())
+        {
+            if (keyPressed->code == sf::Keyboard::Key::Escape)
+                isRunning = false;
+        }
     }
 }
 

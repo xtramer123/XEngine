@@ -1,5 +1,6 @@
 #include "Editor/InspectorPanel.hpp"
 #include <imgui.h>
+#include <cstdint>
 
 InspectorPanel::InspectorPanel(/* args */)
 {
@@ -42,9 +43,9 @@ void InspectorPanel::draw(RenderWindow &ventana, Color &colorFondoBack)
     ImGui::Text("Color de fondo del motor");
     if (ImGui::ColorEdit3("Fondo", colorFondo))
     {
-        colorFondoBack.r = static_cast<Uint8>(colorFondo[0] * 255.0f);
-        colorFondoBack.g = static_cast<Uint8>(colorFondo[1] * 255.0f);
-        colorFondoBack.b = static_cast<Uint8>(colorFondo[2] * 255.0f);
+        colorFondoBack.r = static_cast<std::uint8_t>(colorFondo[0] * 255.0f);
+        colorFondoBack.g = static_cast<std::uint8_t>(colorFondo[1] * 255.0f);
+        colorFondoBack.b = static_cast<std::uint8_t>(colorFondo[2] * 255.0f);
     }
     ImGui::End();
 }
