@@ -1,15 +1,18 @@
 #pragma once
 #include <SFML/Graphics.hpp>
+#include "Motor/Extremo.hpp"
+#include <cstdint>
 using namespace sf;
 
 class InspectorPanel
 {
 private:
-    float m_posicion_Inspector[2];
-    float colorFondo[3]; // RGB pues
+    float colorFondo[3];
+    char m_tituloBuf[128];
 
 public:
-    InspectorPanel(/* args */);
+    InspectorPanel();
     ~InspectorPanel();
-    void draw(RenderWindow &ventana, Color &colorFondoBack);
+
+    void draw(RenderWindow &ventana, Color &colorFondoBack, Extremo *extremo);
 };

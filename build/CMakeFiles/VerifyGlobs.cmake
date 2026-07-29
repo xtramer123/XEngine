@@ -31,8 +31,11 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/isaac/Documentos/PROYECTOS/XEngine/src/*.cpp")
 set(OLD_GLOB
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/FileExplorer.cpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/HierarchyPanel.cpp"
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/InspectorPanel.cpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/ViewportPanel.cpp"
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Motor/Engine.cpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Motor/Extremo.cpp"
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/main.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
@@ -85,8 +88,11 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/isaac/Documentos/PROYECTOS/XEngine/src/*.hpp")
 set(OLD_GLOB
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/FileExplorer.hpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/HierarchyPanel.hpp"
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/InspectorPanel.hpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Editor/ViewportPanel.hpp"
   "/home/isaac/Documentos/PROYECTOS/XEngine/src/Motor/Engine.hpp"
+  "/home/isaac/Documentos/PROYECTOS/XEngine/src/Motor/Extremo.hpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
